@@ -1,12 +1,10 @@
 # Orelyx interfaces
 
-The ABIs and the contract addresses that [Orelyx](https://orelyx.vercel.app) uses on Robinhood Chain, as plain JSON and
-as typed constants for [viem](https://viem.sh).
+ABIs and addresses of the [Orelyx](https://orelyx.vercel.app) contracts on Robinhood Chain (chain ID 4663), and of the
+Uniswap v4 contracts it uses, as plain JSON and as `as const` TypeScript for viem.
 
 Orelyx has one contract of its own, the Launcher, and the token that the Launcher deploys for every coin. Everything else
 is public infrastructure, and this repository lists where it lives.
-
-## Files
 
 | Path | Contents |
 | :--- | :--- |
@@ -59,12 +57,8 @@ const { launcher } = deployments[4663].orelyx;
 
 ## Related
 
-| Repository | What it holds |
-| :--- | :--- |
-| [contracts](https://github.com/Orelyx-apps/contracts) | The Launcher and token sources and a script that rebuilds their bytecode |
-| [verify](https://github.com/Orelyx-apps/verify) | Checks that an address is an Orelyx coin |
-| [api](https://github.com/Orelyx-apps/api) | The public read API |
+[contracts](https://github.com/Orelyx-apps/contracts) · [api](https://github.com/Orelyx-apps/api) · [docs](https://github.com/Orelyx-apps/docs) · [verify](https://github.com/Orelyx-apps/verify)
 
 ## License
 
-[MIT](LICENSE)
+MIT
